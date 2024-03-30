@@ -1,0 +1,1 @@
+curl -LO https://its-pointless.github.io/setup-pointless-repo.sh
